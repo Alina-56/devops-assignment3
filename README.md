@@ -52,3 +52,4 @@ curl http://localhost/health
 ## Tech Stack
 
 Docker · Docker Compose · GitHub Actions · Kubernetes · Minikube · MySQL 8.0 · Flask · Nginx
+
